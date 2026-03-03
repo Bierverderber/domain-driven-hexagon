@@ -1,2 +1,3 @@
 new line for new file
 another line for my favorite file
+Last line for my favorite file
